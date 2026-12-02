@@ -18,81 +18,16 @@
         <h1>Портфоліо Кирилл</h1>
 
         <nav>
-            <a href="#about">Про мене</a>
-            <a href="#projects">Роботи</a>
-            <a href="#contacts">Контакти</a>
+            <a href="#/" data-link>Усі роботи</a>
+            <a href="#/category/Web" data-link>Web</a>
+            <a href="#/category/Desktop" data-link>Desktop</a>
+            <a href="#/category/Console" data-link>Console</a>
+            <a href="#/category/Design" data-link>Design</a>
         </nav>
     </header>
 
-    <main>
-        <section id="about">
-            <h2>Про мене</h2>
-            <p>Студент 2 курсу ФІОТ КПІ. Займаюся вивченням веброзробки та системного програмування, створюю адаптивні вебсторінки та клієнтські застосунки.</p>
-        </section>
-
-        <section id="projects">
-            <h2>Роботи</h2>
-
-            <!-- Форма додавання нового проекту -->
-            <form id="add-project-form">
-                <h3>Додати нову роботу</h3>
-                <div>
-                    <label for="project-title">Назва роботи:</label>
-                    <input type="text" name="title" id="project-title" required>
-                </div>
-                <div>
-                    <label for="project-year">Рік Створення</label>
-                    <input type="number" name="year" id="project-year" min="2000" required>
-                </div>
-                <div>
-                    <label for="project-category">Категорія:</label>
-                    <select name="category" id="project-category" required>
-                        <option value="Web">Web</option>
-                        <option value="Desktop">Desktop</option>
-                        <option value="Console">Console</option>
-                        <option value="Design">Design</option>
-                    </select>
-                </div>
-                <button type="submit">Додати роботу</button>
-            </form>
-
-            <!-- Блок фільтрації -->
-            <div class="filter-block">
-                <label for="filter-category">Фільтр за категорією:</label>
-                <select id="filter-category">
-                    <option value="all">Усі категорії</option>
-                    <option value="Web">Web</option>
-                    <option value="Desktop">Desktop</option>
-                    <option value="Console">Console</option>
-                    <option value="Design">Design</option>
-                </select>
-            </div>
-
-            <p id="loading-state" class="hidden">Завантаження даних...</p>
-            <p id="error-message" class="hidden" style="color: red; font-weight: bold;"></p>
-
-            <!-- Кнопка оновлення даних -->
-            <button type="button" id="refresh-btn">Оновити дані</button>
-            
-            <!-- Контейнер для монтування React-застосунку -->
-            <!-- <div id="portfolio-app"></div> -->
-
-            <div class="gallery-controls">
-                <p id="projects-count">Кількість робіт: 0</p>
-                <button type="button" id="toggle-animation-btn">Пауза анімації</button>
-            </div>
-            <div class="cards" id="gallery"></div>
-        </section>
-
-        <aside>
-            <h2>Навички</h2>
-            <ul>
-                <li>HTML5 / CSS3</li>
-                <li>C#</li>
-                <li>Git</li>
-            </ul>
-        </aside>
-    </main>
+    <!-- Контейнер для динамічного рендеру SPA-сторінок -->
+    <main id="app"></main>
 
     <footer id="contacts">
         <h2>Контакти</h2>
